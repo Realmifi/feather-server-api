@@ -1,6 +1,6 @@
 plugins {
     id("feather-server-api.java-conventions")
-    id("com.github.johnrengelman.shadow") version "7.1.2"
+    id("com.gradleup.shadow") version "9.3.1"
 }
 
 java {
@@ -12,7 +12,7 @@ java {
 repositories {
     maven {
         name = "velocity-snapshots"
-        url = uri("https://repo.velocitypowered.com/snapshots/")
+        url = uri("https://repo.papermc.io/repository/maven-public/")
     }
 }
 
