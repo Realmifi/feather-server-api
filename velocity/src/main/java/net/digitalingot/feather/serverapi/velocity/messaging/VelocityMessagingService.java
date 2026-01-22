@@ -69,8 +69,6 @@ public class VelocityMessagingService {
 
   @Subscribe
   public void onPluginMessage(PluginMessageEvent event) {
-    event.setResult(PluginMessageEvent.ForwardResult.handled());
-
     if (!(event.getSource() instanceof Player player)) {
       return;
     }
@@ -78,6 +76,7 @@ public class VelocityMessagingService {
     if (!event.getIdentifier().equals(CHANNEL)) {
       return;
     }
+    event.setResult(PluginMessageEvent.ForwardResult.handled());
 
     VelocityFeatherPlayer featherPlayer = this.playerService.getPlayer(player.getUniqueId());
 
